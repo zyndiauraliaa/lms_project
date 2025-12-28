@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'LearnFlux - Smart Learning Management System')
+@section('title', 'LMS - Smart Learning Management System')
 
 @section('content')
     {{-- NAVBAR --}}
@@ -10,7 +10,7 @@
                 <div class="shrink-0 flex items-center">
                     <span
                         class="text-2xl font-bold bg-clip-text text-transparent bg-linear-to-r from-blue-600 to-indigo-600">
-                        LearnFlux
+                        LMS
                     </span>
                 </div>
                 <div>
@@ -51,7 +51,7 @@
     <section id="features" class="py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <h2 class="text-3xl font-bold text-gray-900 sm:text-4xl">Mengapa Memilih LearnFlux?</h2>
+                <h2 class="text-3xl font-bold text-gray-900 sm:text-4xl">Mengapa Memilih LMS?</h2>
                 <p class="mt-4 text-lg text-gray-600">Solusi lengkap untuk semua kebutuhan pendidikan modern</p>
             </div>
 
@@ -118,7 +118,7 @@
                 {{-- CTA Card --}}
                 <div class="p-8 bg-blue-600 rounded-2xl text-white flex flex-col justify-center items-center text-center">
                     <h3 class="text-xl font-bold mb-3">Siap Bergabung?</h3>
-                    <p class="text-blue-100 mb-6">Mulai perjalanan pendidikan digital Anda hari ini bersama LearnFlux.</p>
+                    <p class="text-blue-100 mb-6">Mulai perjalanan pendidikan digital Anda hari ini bersama LMS.</p>
                     <a href="{{ route('school.register') }}"
                         class="inline-block w-full py-3 bg-white text-blue-600 font-bold rounded-lg hover:bg-blue-50 transition">
                         Masuk Sekarang
@@ -132,7 +132,7 @@
     <footer class="bg-gray-900 text-gray-300 py-12 border-t border-gray-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-4 gap-8">
             <div class="col-span-1 md:col-span-2">
-                <span class="text-2xl font-bold text-white mb-4 block">LearnFlux</span>
+                <span class="text-2xl font-bold text-white mb-4 block">LMS</span>
                 <p class="text-gray-400 max-w-xs">Membangun masa depan pendidikan Indonesia dengan teknologi yang
                     terintegrasi dan mudah digunakan.</p>
             </div>
@@ -155,7 +155,7 @@
         </div>
         <div
             class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-gray-800 text-center text-sm text-gray-500">
-            &copy; {{ date('Y') }} LearnFlux LMS. Semua Hak Dilindungi.
+            &copy; {{ date('Y') }} LMS. Semua Hak Dilindungi.
         </div>
     </footer>
 @endsection

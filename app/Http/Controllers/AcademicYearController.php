@@ -53,7 +53,7 @@ class AcademicYearController extends Controller
         $academicYear = AcademicYear::where('school_id', Auth::user()->school_id)->findOrFail($id);
         
         if ($academicYear->is_active) {
-             return redirect()->back()->with('error', 'Tidak dapat menghapus tahun ajaran yang sedang aktif.');
+            return redirect()->back()->with('error', 'Tidak dapat menghapus tahun ajaran yang sedang aktif.');
         }
 
         $academicYear->delete();

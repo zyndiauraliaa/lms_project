@@ -85,7 +85,7 @@ class ClassScheduleController extends Controller
         } elseif ($academicYearId && $classroomId) {
             $query->whereHas('course', function($q) use ($academicYearId, $classroomId) {
                 $q->where('academic_year_id', $academicYearId)
-                  ->where('classroom_id', $classroomId);
+                ->where('classroom_id', $classroomId);
             });
         } else {
             return response()->json([]);

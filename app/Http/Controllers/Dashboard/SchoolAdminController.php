@@ -24,8 +24,8 @@ class SchoolAdminController extends Controller
         $studentsWithGenerics = \App\Models\Student::where('school_id', $schoolId)
             ->where(function($q) {
                 $q->whereNull('nis')
-                  ->orWhereNull('alamat')
-                  ->orWhereNull('telepon');
+                ->orWhereNull('alamat')
+                ->orWhereNull('telepon');
             })->count();
         
         $studentDataProgress = $totalStudents > 0 
@@ -36,7 +36,7 @@ class SchoolAdminController extends Controller
         $teachersWithGenerics = \App\Models\Teacher::where('school_id', $schoolId)
             ->where(function($q) {
                 $q->whereNull('nip')
-                  ->orWhereNull('specialization');
+                ->orWhereNull('specialization');
             })->count();
 
         $teacherDataProgress = $totalTeachers > 0

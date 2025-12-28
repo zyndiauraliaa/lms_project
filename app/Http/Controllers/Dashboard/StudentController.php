@@ -12,7 +12,7 @@ class StudentController extends Controller
         $student = auth()->user()->student;
         
         if (!$student) {
-             return redirect()->route('dashboard.index')->with('error', 'Data siswa tidak ditemukan.');
+            return redirect()->route('dashboard.index')->with('error', 'Data siswa tidak ditemukan.');
         }
 
         $classroom = $student->classroom;
@@ -111,11 +111,11 @@ class StudentController extends Controller
             $q->where('student_id', $student->id);
         }, 'exams' => function($q) use ($student) {
             $q->where('is_published', true)
-              ->orderBy('start_time')
-              ->withCount('questions')
-              ->with(['attempts' => function($q2) use ($student) {
-                  $q2->where('student_id', $student->id);
-              }]);
+            ->orderBy('start_time')
+            ->withCount('questions')
+            ->with(['attempts' => function($q2) use ($student) {
+                $q2->where('student_id', $student->id);
+            }]);
         }])->findOrFail($id);
 
         // Security check: confirm student is in the class of this course
@@ -241,7 +241,7 @@ class StudentController extends Controller
         $assignment = \App\Models\Assignment::with(['course.subject', 'course.teacher.user'])->findOrFail($id);
 
         if ($assignment->course->classroom_id !== $student->classroom_id) {
-             abort(403);
+            abort(403);
         }
 
         $submission = \App\Models\AssignmentSubmission::where('assignment_id', $id)
